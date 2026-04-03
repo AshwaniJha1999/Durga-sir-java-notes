@@ -1,0 +1,2 @@
+abstraction-hiding internal implementation and providing set of srvices which we are offering to the consumer 
+abstraction made of with mainly two things = abstract class + interface 

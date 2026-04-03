@@ -1,0 +1,38 @@
+/*>Topic 
+-->the process of binding data and its component into a single unit is called encapsulation 
+-->if any component follows data hiding and abstraction concept such type of component said to be encapsulated
+-->Encapsulation = data hiding + abstraction */
+
+
+
+
+
+
+public class Account {
+    private double balance = 200;// intialize
+
+    public double getBalance() {
+        return balance;
+    }
+
+    public void setBalance(double balance) {
+        this.balance = balance;
+    }
+}
+class B{
+    public static void main(String[] args) {
+        Account myAccount = new Account();//create instance
+
+        //show intiial balance
+        System.out.println("initial bal::" +myAccount.getBalance());
+
+
+        //update balance
+        myAccount.setBalance(500);
+
+        // show updated balance
+        System.out.println("update bal:: "+myAccount.getBalance());
+
+    }
+}
+
